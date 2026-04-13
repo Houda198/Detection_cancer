@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/
+raw/
+processed/
+*.keras
+.ipynb_checkpoints/

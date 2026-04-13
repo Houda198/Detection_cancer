@@ -1,0 +1,12 @@
+### 2️⃣ Fichier `requirements.txt`
+Ce fichier liste les bibliothèques dont ton projet a besoin.
+
+```text
+tensorflow>=2.11.0
+streamlit
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
